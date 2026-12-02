@@ -1,8 +1,8 @@
 # Question bank and source record
 
-## Local BOC expansion - 3 December 2026
+## Published BOC expansion - 3 December 2026
 
-The local bank contains **552 original questions**, including **54 new BOC seventh-edition questions**: 18 each for AUBF/Clinical Microscopy, Clinical Chemistry and Immunoserology/Blood Banking. All 498 earlier objects are preserved. This update is local and unpublished. See [the source and verification record](BOC-SEVENTH-SOURCE-2026-12-03.md) for the supplied scan, exact PDF pages, editorial exclusions and outstanding independent MLS review. Older inventories below describe earlier batches.
+The available bank contains **552 original questions**, including **54 new BOC seventh-edition questions**: 18 each for AUBF/Clinical Microscopy, Clinical Chemistry and Immunoserology/Blood Banking. All 498 earlier objects are preserved. Published as LabSprint 0.5.1 at https://labsprint.vercel.app. See [the source and verification record](BOC-SEVENTH-SOURCE-2026-12-03.md) for the supplied scan, exact PDF pages, editorial exclusions and outstanding independent MLS review. Older inventories below describe earlier batches.
 
 ## Current refresh - 10 November 2026
 

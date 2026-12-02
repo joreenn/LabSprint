@@ -1,6 +1,6 @@
 # BOC seventh-edition priority expansion - 3 December 2026
 
-**Status: 54 original BOC questions integrated; 552 total. The content-only release passed all 65 tests and the production build. Commit/push/deployment verification is the next step.** Preserve the separate PDF Lesson Studio and security-audit work in this dirty checkout.
+**Status: complete, committed, pushed and live as LabSprint 0.5.1 at https://labsprint.vercel.app. There are 54 BOC additions and 552 total questions.** The separate unfinished PDF Lesson Studio and security-audit work remain locally preserved.
 
 ## Scope and source
 
@@ -8,9 +8,9 @@ The owner supplied `C:/Users/joren/Downloads/BOC Seventh Edition.pdf` and priori
 
 The contents and selected complete explanation pages in Chapters 1, 2, 3 and 8 were visually read from rendered images. This is a targeted first batch, not a claim that all 692 pages or every book question has been reviewed. Tested pages have no embedded text. The local OCR helper was blocked by Windows script authorization; no policy or security setting was changed. Source reading proceeded visually. Viewer pages are printed pages plus 20 for every page cited in this batch. Both numbers and the relevant explanation number are retained in each question reference.
 
-Original question stems, choices and explanations were authored from learning objectives. Publisher questions, answer lists, figures, full PDF pages and extracts are not shipped. No AI Gateway request, upload, billing configuration, database migration or production write was made.
+Original question stems, choices and explanations were authored from learning objectives. Publisher questions, answer lists, figures, full PDF pages and extracts are not shipped. No source-PDF upload, AI Gateway request, billing configuration, database migration or hosted learner-data write was made.
 
-## Available counts
+## Published available counts
 
 | Subject                           | Previous |  Added | Local total |
 | --------------------------------- | -------: | -----: | ----------: |
@@ -83,7 +83,7 @@ Primary/authoritative corroboration consulted on 2026-12-03:
 - [CDC syphilis laboratory recommendations](https://www.cdc.gov/mmwr/volumes/73/rr/rr7301a1.htm): RPR flocculation and lipoidal antigen reactivity; one reactive assay is not a complete diagnosis.
 - [CDC meningococcal risk indications](https://www.cdc.gov/meningococcal/hcp/vaccine-recommendations/risk-indications.html): complement deficiencies including C5-C9. The source page lists C5-C8; the question uses the complete terminal C5-C9 group with this corroboration.
 
-## Verification and resume
+## First-batch verification (historical)
 
 - All **97 tests passed**, zero failures, using `node node_modules/tsx/dist/cli.mjs --test --test-concurrency=1 tests/*.test.ts`. This includes 3 new BOC preservation/reachability/calculation tests and the existing progress, authentication, recovery, lesson, bookmark, outbox and history checks.
 - `npm run content:check` passed for **534 questions, 7 subjects, 48 topics**; one empty topic remains. No duplicate IDs, normalized stems, invalid keys, missing explanations or missing source fields were reported.
@@ -140,3 +140,26 @@ Objective overlap review distinguishes the new hydration-form comparison from th
 - First-batch browser evidence above still applies to the unchanged UI. Additional 18-item subject/topic reachability, explained-choice metadata, arithmetic and preservation are covered by tests; no new browser write check is claimed here.
 
 **Next step:** commit the reviewed content-only export to main, push origin, upload only versioned app/config files to the existing LabSprint Vercel project, then confirm production READY, canonical alias, source SHA, all 552 stems and all 54 BOC IDs. No hosted learner data writes are required.
+
+### Publication in progress
+
+Content commit `e37a68f062ba1bfd6519e247826ab51733ac9199` was committed and pushed to origin/main. Vercel accepted production deployment `dpl_fC3M3pY6knkhbYqqm14McWG9DmFN` (`labsprint-pe7ualq8a-joreenns-projects.vercel.app`) with matching commit metadata. Its last observed state is BUILDING. Exactly 84 committed app/config files were uploaded; private PDFs/extracts, credentials, local data and Lesson Studio work were excluded. Next: wait for READY, verify/promote the canonical alias if needed, run ignored `tmp/boc7-2026-12-03/verify-hosted.py`, then commit/push verified release documentation. Do not create another deployment merely because work was interrupted.
+
+### Final label correction
+
+Deployment `dpl_fC3M3pY6knkhbYqqm14McWG9DmFN` reached READY and the canonical alias. Anonymous asset checks found all 552 stems and all 54 new IDs, but caught a pre-existing hardcoded Preferences label still reading v0.5.0 despite package version 0.5.1. Updating that single label in the clean release and working checkout. No learner data or academic content changed. Next: rebuild, commit/push the label-only fix, deploy that committed source, then repeat canonical asset/version checks. The first unrestricted URL check failed local DNS; the approved connection retry reached the site successfully.
+
+**Final deployment in progress:** the label-only fix is committed and pushed as `4d2ae2fb3207be501aa7715905f2f880e7757359`. Deployment `dpl_HvXGKudebXXyz6WsWzWGoLW8jP5h` (`labsprint-7iy6nd83m-joreenns-projects.vercel.app`) is building from that exact SHA; reuse it when resuming, do not redeploy again. The local rebuild including TypeScript passed. Next: verify READY/canonical alias, rerun `tmp/boc7-2026-12-03/verify-hosted.py` with the approved connection, then record/push final documentation.
+
+## Completed publication and safe resumption
+
+Verified on 3 December 2026 (Asia/Manila):
+
+- Runtime source `4d2ae2fb3207be501aa7715905f2f880e7757359` is pushed to origin/main. Content commit: `e37a68f062ba1bfd6519e247826ab51733ac9199`.
+- Production deployment `dpl_HvXGKudebXXyz6WsWzWGoLW8jP5h` is **READY**, has matching commit metadata, no alias error, and owns `labsprint.vercel.app`. Unique deployment URL: `labsprint-7iy6nd83m-joreenns-projects.vercel.app`.
+- Anonymous checks on the canonical domain found every one of the **498 earlier stems**, all **54 new BOC IDs and stems**, and displayed version **0.5.1** across 12 served scripts. Homepage returned 200; unauthenticated workspace returned 401. Security headers were retained. No production account/progress writes were performed.
+- Exactly 84 versioned app/config files were uploaded. No PDFs, images from the book, private extracts, credentials, local databases, audit artifacts or unfinished Lesson Studio files were uploaded. No external authentication settings or production schema changed.
+- All 65 release tests, content validation, formatting and final production build including TypeScript passed. The final rebuild changed only a visible version string; behavioral suites were not unnecessarily repeated after that label correction.
+- Earlier first-batch local phone/desktop browser evidence is recorded above. No new physical-device or authenticated production write-flow check is claimed for this content release.
+
+**No required content-release step remains.** Do not repeat the PDF scans, integrity fixtures, build, commit or deployment merely because credits interrupt a later conversation. Use this record for future content work. Independent MLS review and current Philippine primary sources for the still-empty Medtech Laws topic remain outstanding. For PDF Lesson Studio work, resume its separate checkpoint; AI stays disabled and migration 5 is still required before publishing that separate feature.

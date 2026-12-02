@@ -1,6 +1,6 @@
 # LabSprint
 
-The 0.5.1 content update adds **54 original BOC seventh-edition questions** (18 each for AUBF, Clinical Chemistry and ISBB), bringing the bank to **552**. All 498 previously published questions retain their IDs, content, versions and references. See [the source and release record](docs/BOC-SEVENTH-SOURCE-2026-12-03.md) for checked pages and verification. Publication status is recorded there.
+The 0.5.1 content update adds **54 original BOC seventh-edition questions** (18 each for AUBF, Clinical Chemistry and ISBB), bringing the bank to **552**. All 498 previously published questions retain their IDs, content, versions and references. See [the source and release record](docs/BOC-SEVENTH-SOURCE-2026-12-03.md) for checked pages and verification. Version 0.5.1 is published and verified at [labsprint.vercel.app](https://labsprint.vercel.app).
 
 A self-paced Medical Laboratory Science reviewer for MTAP, mockboards, and board-exam preparation. Choose any subject, answer touchscreen-friendly multiple-choice questions, and learn from the rationale for every option.
 
@@ -24,7 +24,7 @@ For the previous 0.2 release, the production build passed, hosted additive migra
 
 ## Hosted project
 
-LabSprint **0.4.3** is live at [labsprint.vercel.app](https://labsprint.vercel.app). Deployment `dpl_9Kf4Etc28xcHq9Mynj6mUvyY16dL` is READY and promoted, built from commit `14ce15bb1628a81cbb17a3562ef090886e8702ab`. The canonical alias and commit metadata were verified. Anonymous checks found all 450 previous stems and 24 new IDs/stems in served assets, version 0.4.3, home HTTP 200, and workspace HTTP 401. All 14 targeted content tests, TypeScript, formatting, content validation, and the production build passed. This content-only release performed no production account/progress writes. See [the release checkpoint](docs/RESUME-V043.md) and [source review](docs/CONTENT-CONTINUATION-2026-11-11.md).
+LabSprint **0.5.1** is live at [labsprint.vercel.app](https://labsprint.vercel.app). Deployment `dpl_HvXGKudebXXyz6WsWzWGoLW8jP5h` is READY with the canonical alias, built from commit `4d2ae2fb3207be501aa7715905f2f880e7757359`. Anonymous served-asset checks found all 552 question stems, all 54 BOC IDs and version 0.5.1; unauthenticated workspace access remains rejected. See [the source and release checkpoint](docs/BOC-SEVENTH-SOURCE-2026-12-03.md).
 
 Vercel project `labsprint` is configured in `joreenns-projects`, with a production-only Neon Free database named `labsprint-db` in Singapore (`sin1`). Hosted migrations include the additive appearance and recovery-code changes, and authentication/database secrets are configured in Vercel. Production has public access as approved by the owner; previews remain protected. Source is versioned in [joreenn/LabSprint](https://github.com/joreenn/LabSprint). Vercel deployments currently use source uploads; automatic Git deployments are not configured. See [deployment details](docs/DEPLOYMENT.md).
 

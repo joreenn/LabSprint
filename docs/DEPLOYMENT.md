@@ -12,13 +12,13 @@
 | Database scope          | Production only                                                                          |
 | Authentication          | Better Auth email/password, secrets configured in Vercel                                 |
 | Canonical auth origin   | `https://labsprint.vercel.app`                                                           |
-| Current release         | LabSprint 0.4.3, 11 November 2026                                                        |
-| Current deployment      | `dpl_9Kf4Etc28xcHq9Mynj6mUvyY16dL` — READY and promoted                                  |
-| Source commit           | `14ce15bb1628a81cbb17a3562ef090886e8702ab`                                               |
+| Current release         | LabSprint 0.5.1, 3 December 2026                                                         |
+| Current deployment      | `dpl_HvXGKudebXXyz6WsWzWGoLW8jP5h` — READY with canonical alias                          |
+| Source commit           | `4d2ae2fb3207be501aa7715905f2f880e7757359`                                               |
 | Source integration      | Direct source upload from versioned source; automatic Git deployments are not configured |
 | Access                  | Public production approved by the owner; protected previews                              |
 
-Vercel confirmed the current deployment is READY with the canonical alias and matching source commit. Anonymous HTTP and served-asset checks confirmed 474 question stems (450 existing and 24 new), the 24 new IDs, and version 0.4.3. All 14 targeted content tests, TypeScript, formatting, content checks, and the production build passed. Backend/authentication suites and authenticated browser write-flow checks were not repeated for this content-only release. No production account/progress writes were performed. See [the current checkpoint](RESUME-V043.md) for exact boundaries, [the prior checkpoint](RESUME-V042.md) for earlier browser/full-suite evidence, and [VERIFICATION.md](VERIFICATION.md) for historical recovery evidence.
+Vercel confirmed the current deployment is READY with the canonical alias and matching source commit. Anonymous served-asset checks confirmed 552 question stems (498 existing and 54 BOC additions), all 54 new IDs and version 0.5.1. All 65 release tests, content validation, formatting and the final production build including TypeScript passed. No production account/progress writes were performed. See [the current source and release checkpoint](BOC-SEVENTH-SOURCE-2026-12-03.md) for source pages, editorial limits and exact verification boundaries.
 
 Hosted migrations 2 (appearance), 3 (recovery-code hashes), and 4 (recovery-accounting index) were applied additively using Vercel's production environment runner. Migration 4 was verified during the 0.4.1 release and was not repeated for this content-only release. Existing accounts and history were not replaced. The initial 30 October deployment was `dpl_8sZynD9k3P1HEpwnnN4hMCiMPVpv`; it is retained as historical release information rather than the current version.
 
@@ -28,7 +28,7 @@ Use only [labsprint.vercel.app](https://labsprint.vercel.app) for learners. Auth
 
 ## Files and secrets
 
-The 0.4.3 upload used an explicit allowlist of 75 source/configuration files exported from the committed source. No book PDFs, extracted text, local data, credentials, audit artifacts, or local skills were uploaded. `.vercelignore` also excludes private/generated files for future CLI deployments. Review this file whenever adding data or tooling to the project.
+The 0.5.1 upload used an explicit allowlist of 84 app/configuration files exported from the committed source. No book PDFs, extracted text, local data, credentials, audit artifacts or unfinished PDF Lesson Studio files were uploaded. `.vercelignore` also excludes private/generated files for future CLI deployments. Review this file whenever adding data or tooling to the project.
 
 Vercel holds these production variables; their values must remain private:
 
@@ -56,7 +56,7 @@ The build command is `npm run build`, using Webpack and self-hosted fonts. Run t
 
 ## Database changes
 
-Hosted migrations 1–3 are applied, including additive appearance and recovery-code storage. For future schema changes, add a numbered migration without rewriting previously deployed migrations. Apply it to the intended target before serving code that depends on it.
+Hosted migrations 1–4 are applied, including additive appearance and recovery-code storage. For future schema changes, add a numbered migration without rewriting previously deployed migrations. Apply it to the intended target before serving code that depends on it.
 
 The confirmed initial production command was:
 
@@ -85,6 +85,6 @@ These are acceptance steps, not claims that every hosted check has already passe
 
 ## Operational limits
 
-The test edition contains 474 original questions. It is not comprehensive or independently expert-validated exam coverage. See the source-audit records for checked pages and limitations. Philippine Medtech Laws questions require verified current Philippine primary sources. Password recovery uses saved one-time codes; the owner chose this approach instead of configuring an email-sending domain. Optional email plumbing remains disabled without provider credentials and a verified sender. Full offline practice, account deletion, backups policy, and content administration remain future work. Use provider backup options as progress becomes important.
+The test edition contains 552 original questions. It is not comprehensive or independently expert-validated exam coverage. See the source-audit records for checked pages and limitations. Philippine Medtech Laws questions require verified current Philippine primary sources. Password recovery uses saved one-time codes; the owner chose this approach instead of configuring an email-sending domain. Optional email plumbing remains disabled without provider credentials and a verified sender. Full offline practice, account deletion, backups policy, and content administration remain future work. Use provider backup options as progress becomes important.
 
 Anyone who receives the public production link may register. Each account's stored progress remains private to that account. Sharing the URL is not an invitation-code access control mechanism.
