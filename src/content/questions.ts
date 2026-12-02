@@ -8,6 +8,7 @@ import { referenceRefreshQuestions } from './reference-refresh-questions';
 import { returnedReviewerQuestions } from './returned-reviewer-questions';
 import { microParasiteContinuation } from './micro-parasite-continuation';
 import { thinTopicQuestions } from './thin-topic-questions';
+import { bocSeventhQuestions } from './boc-seventh-questions';
 
 export const subjects: Subject[] = [
   {
@@ -161,6 +162,7 @@ function item(
 // This starter bank is source-checked but still requires independent faculty review before expansion.
 export const questions: Question[] = [
   ...thinTopicQuestions,
+  ...bocSeventhQuestions,
   ...microParasiteContinuation,
   ...returnedReviewerQuestions,
   ...extraQuestions,

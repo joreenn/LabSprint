@@ -1,5 +1,9 @@
 # Question bank and source record
 
+## Local BOC expansion - 3 December 2026
+
+The local bank contains **552 original questions**, including **54 new BOC seventh-edition questions**: 18 each for AUBF/Clinical Microscopy, Clinical Chemistry and Immunoserology/Blood Banking. All 498 earlier objects are preserved. This update is local and unpublished. See [the source and verification record](BOC-SEVENTH-SOURCE-2026-12-03.md) for the supplied scan, exact PDF pages, editorial exclusions and outstanding independent MLS review. Older inventories below describe earlier batches.
+
 ## Current refresh - 10 November 2026
 
 The bank now contains **408 original questions**: 42 new items across the seven subject groups, with all 366 earlier items preserved unchanged. The available Harr fourth/fifth editions, Apollon, Hubbard, Rodak, and Strasinger PDFs were reopened for targeted source checking. [The refresh record](CONTENT-REFRESH-2026-11-10.md) lists every new objective and checked viewer page, duplicate-review evidence, and the previously supplied books unavailable for a fresh scan. The older inventory below is historical.

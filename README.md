@@ -1,5 +1,7 @@
 # LabSprint
 
+The 0.5.1 content update adds **54 original BOC seventh-edition questions** (18 each for AUBF, Clinical Chemistry and ISBB), bringing the bank to **552**. All 498 previously published questions retain their IDs, content, versions and references. See [the source and release record](docs/BOC-SEVENTH-SOURCE-2026-12-03.md) for checked pages and verification. Publication status is recorded there.
+
 A self-paced Medical Laboratory Science reviewer for MTAP, mockboards, and board-exam preparation. Choose any subject, answer touchscreen-friendly multiple-choice questions, and learn from the rationale for every option.
 
 This is a test project with a deliberately small, source-checked starter question bank. It is not a complete exam syllabus or a prediction of passing an examination.
